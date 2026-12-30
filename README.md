@@ -6,22 +6,22 @@ AI systems & multimodal algorithm engineer building **model-agnostic post-traini
 
 ## Projects
 
-| Repository | V9 highlights |
+| Repository | V10 highlights |
 |---|---|
-| [agent-eval-harness](https://github.com/shz1073-code/agent-eval-harness) `v0.6.0` | Standard-library MCP replay and drift monitoring. With a threshold of 100, E-SR averaged 125.6 steps to a false alarm and 22.1 steps to detect an abrupt 15 pp drop in simulation. |
-| [video-verifier-kit](https://github.com/shz1073-code/video-verifier-kit) `v0.6.0` | On 192 Qwen3.5-4B LoRA development clips at G=16, the logit shift reduced weighted sparse gradient MSE by 60.5% vs OracleGamma-SN and ordinal graded MSE by 90.1% vs RLOO. |
-| [vllm-multimodal-drift-lab](https://github.com/shz1073-code/vllm-multimodal-drift-lab) `v0.9.0` | On 64 RTX 4090 development clips, FP32 vision reduced top-1 flips from 4 to 0 against the batch-one reference. Throughput fell from 13.61 to 10.02 clips/s and peak allocation rose 637.8 MiB. |
+| [agent-eval-harness](https://github.com/shz1073-code/agent-eval-harness) `v0.7.0` | Standard-library abstention and OTLP export. At a 5% target and n=100, simulated CRC risk was 2.95% at 84.4% answer coverage. |
+| [video-verifier-kit](https://github.com/shz1073-code/video-verifier-kit) `v0.7.0` | On 192 Qwen3.5-4B LoRA clips at G=4, logit-shifted WOR-HT cut weighted gradient MSE by 79.8% versus shifted iid inclusion. |
+| [vllm-multimodal-drift-lab](https://github.com/shz1073-code/vllm-multimodal-drift-lab) `v1.0.0` | RTX 4090 margin routing on 64 held-out unpadded clips reached 12.72 clips/s with 1 flip. Static FP32 vision reached 10.11 with none. |
 | [interventional-x](https://github.com/shz1073-code/interventional-x) `v8.0.0` | Medical-video research case study covering action recognition, evidence verification, agent fault recovery and temporal localization. |
 
 Also see **[FreqDec-GWNet](https://github.com/shz1073-code/FreqDec-GWNet)** for real-time frequency-guided fluoroscopy guidewire segmentation (`87.14%` Dice, `77.44%` IoU, `8.64 ms` P50 latency).
 
-## V9 measurements
+## V10 measurements
 
-[![Gradient error and temperature exploration](https://raw.githubusercontent.com/shz1073-code/video-verifier-kit/main/assets/v9_generalized_inclusion_pg.png)](https://github.com/shz1073-code/video-verifier-kit)
+[![Sampling without replacement and gradient error](https://raw.githubusercontent.com/shz1073-code/video-verifier-kit/main/assets/v10_wor_gumbel_pg.png)](https://github.com/shz1073-code/video-verifier-kit)
 
-[![Drift detection delays and MCP replay](https://raw.githubusercontent.com/shz1073-code/agent-eval-harness/main/assets/v9_mcp_and_edetector.png)](https://github.com/shz1073-code/agent-eval-harness)
+[![Answer coverage and risk under distribution shift](https://raw.githubusercontent.com/shz1073-code/agent-eval-harness/main/assets/v10_conformal_otel.png)](https://github.com/shz1073-code/agent-eval-harness)
 
-[![Vision precision, throughput and GPU memory](https://raw.githubusercontent.com/shz1073-code/vllm-multimodal-drift-lab/main/assets/v9_fp32_vision_guard.png)](https://github.com/shz1073-code/vllm-multimodal-drift-lab)
+[![Adaptive precision and seven-model capacity estimates](https://raw.githubusercontent.com/shz1073-code/vllm-multimodal-drift-lab/main/assets/v10_adaptive_precision.png)](https://github.com/shz1073-code/vllm-multimodal-drift-lab)
 
 ## Stack
 
